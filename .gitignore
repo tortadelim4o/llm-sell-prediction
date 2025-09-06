@@ -44,3 +44,5 @@ next-env.d.ts
 *.csv
 cache
 package-lock.json
+
+models/*.gguf
